@@ -3,6 +3,7 @@
 //                   keys: "extra spellings" -> helps search find the song
 // After editing, change ?v=1 to ?v=2 in index.html so browsers load the new file.
 const songData = [
+  { name: "yesayya-vandanaalayya", artist: "K J Philip", album: "Single", url: "/telugu-songs/yesayya-vandanaalayya.html" },
   { name: "Melulu Nee Melulu", artist: "Philip Jacob", album: "Single", url: "/telugu-songs/melulu-nee-melulu.html" },
   { name: "Urakunduma Nilichi", artist: "Chandra Rudrapati", album: "Single", url: "/telugu-songs/urakunduma-nilichi-choduma.html" },
   { name: "Prabhu Kristhesu Neeke", artist: "Zion Songs", album: "Single", url: "/telugu-songs/prabhu-kristhesu-neeke.html" },
